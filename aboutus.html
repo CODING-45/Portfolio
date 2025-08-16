@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About Us</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      text-decoration: none;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      overflow: hidden;
+    }
+
+    html, body {
+      background-color: black;
+      width: 100%;
+      height: 100%;
+    }
+
+    .container {
+      height: 4.4vw;
+      width: 100%;
+      border-bottom: 0.1vw solid rgba(255, 0, 0, 0.765);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.8vw 1.5vw;
+    }
+
+    .logo {
+      color: red;
+      font-size: 1.8vw;
+      font-weight: 800;
+      margin-left: 3vw;
+      transition: transform 0.3s;
+    }
+
+    .logo:hover {
+      transform: scale(1.1);
+      cursor: pointer;
+    }
+
+    .logo:active {
+      transform: scale(1);
+    }
+
+    main {
+      display: flex;
+      height: calc(100% - 4.4vw);
+      width: 100%;
+      padding: 3vw;
+      color: white;
+    }
+
+    .about-left {
+      width: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-left img {
+      width: 30vw;
+      height: 30vw;
+      object-fit: cover;
+      border-radius: 50%;
+      filter: drop-shadow(1px 1px 20px red);
+      -webkit-animation: tilt-in-fwd-tr 0.6s ease both;
+      animation: tilt-in-fwd-tr 0.6s ease both;
+    }
+
+    .about-right {
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 2vw;
+    }
+
+    .about-right h1 {
+      font-size: 3.5vw;
+      margin-bottom: 1vw;
+      color: red;
+      animation: text-focus-in 0.6s ease both;
+    }
+
+    .about-right p {
+      font-size: 1.4vw;
+      line-height: 2.2vw;
+      animation: text-focus-in 0.6s ease both;
+    }
+
+    span {
+      color: red;
+    }
+
+    @-webkit-keyframes text-focus-in {
+      0% {
+        -webkit-filter: blur(12px);
+        filter: blur(12px);
+        opacity: 0;
+      }
+      100% {
+        -webkit-filter: blur(0px);
+        filter: blur(0px);
+        opacity: 1;
+      }
+    }
+
+    @keyframes text-focus-in {
+      0% {
+        filter: blur(12px);
+        opacity: 0;
+      }
+      100% {
+        filter: blur(0px);
+        opacity: 1;
+      }
+    }
+
+    @-webkit-keyframes tilt-in-fwd-tr {
+      0% {
+        -webkit-transform: rotateY(20deg) rotateX(35deg) translate(300px, -300px) skew(-35deg, 10deg);
+        transform: rotateY(20deg) rotateX(35deg) translate(300px, -300px) skew(-35deg, 10deg);
+        opacity: 0;
+      }
+      100% {
+        -webkit-transform: rotateY(0) rotateX(0deg) translate(0, 0) skew(0deg, 0deg);
+        transform: rotateY(0) rotateX(0deg) translate(0, 0) skew(0deg, 0deg);
+        opacity: 1;
+      }
+    }
+
+    @keyframes tilt-in-fwd-tr {
+      0% {
+        transform: rotateY(20deg) rotateX(35deg) translate(300px, -300px) skew(-35deg, 10deg);
+        opacity: 0;
+      }
+      100% {
+        transform: rotateY(0) rotateX(0deg) translate(0, 0) skew(0deg, 0deg);
+        opacity: 1;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="container">
+    <div class="logo">About<span>Us</span></div>
+  </header>
+
+  <main>
+    <div class="about-left">
+      <img src="profile.jpg" alt="About Team">
+    </div>
+    <div class="about-right">
+      <h1>ABOUT<span> US</span></h1>
+      <p>
+        We are a team of passionate creatives and developers dedicated to crafting high-impact digital experiences.
+        From interactive web design to front-end development, our mission is to blend design and functionality seamlessly.
+        <br><br>
+        Our core values revolve around innovation, integrity, and continual growth.
+        We believe in pushing creative boundaries while staying grounded in user-centric design principles.
+      </p>
+    </div>
+  </main>
+</body>
+</html>

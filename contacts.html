@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacts - Shreyas Portfolio</title>
+  <style>
+    /* Reset and base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      color: white;
+    }
+
+    body {
+      background-color: black;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 2vw;
+    }
+
+    h1 {
+      color: red;
+      font-size: 3.5vw;
+      margin-bottom: 1vw;
+      text-align: center;
+      animation: text-focus-in 0.5s cubic-bezier(0.55, 0.085, 0.68, 0.53) both;
+    }
+
+    p {
+      font-size: 1.3vw;
+      margin-bottom: 3vw;
+      text-align: center;
+      max-width: 600px;
+      animation: text-focus-in 0.5s cubic-bezier(0.55, 0.085, 0.68, 0.53) both;
+    }
+
+    form {
+      background-color: #111;
+      border: 0.1vw solid crimson;
+      border-radius: 1vw;
+      padding: 2vw 3vw;
+      width: 100%;
+      max-width: 600px;
+      box-shadow: 0 0 15px red;
+      animation: text-focus-in 0.5s cubic-bezier(0.55, 0.085, 0.68, 0.53) both;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.7vw;
+      font-weight: 600;
+      color: red;
+      font-size: 1.2vw;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 0.8vw 1vw;
+      margin-bottom: 1.5vw;
+      border-radius: 0.5vw;
+      border: none;
+      font-size: 1.2vw;
+      font-family: inherit;
+      color: black;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 6vw;
+      color: black;
+    }
+
+    input[type="submit"] {
+      background-color: red;
+      color: black;
+      font-weight: 700;
+      font-size: 1.3vw;
+      padding: 1vw 3vw;
+      border: none;
+      border-radius: 2vw;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+    }
+
+    input[type="submit"]:hover {
+      transform: scale(1.1);
+      color: black;
+    }
+    .submit-div{
+      display: flex;
+      justify-content: center;
+    }
+
+    /* Animations */
+    @keyframes text-focus-in {
+      0% {
+        filter: blur(12px);
+        opacity: 0;
+      }
+
+      100% {
+        filter: blur(0);
+        opacity: 1;
+      }
+    }
+
+    /* Responsive for smaller screens */
+    @media (max-width: 768px) {
+      body {
+        padding: 5vw 2vw;
+      }
+
+      h1 {
+        font-size: 6vw;
+      }
+
+      p,
+      label,
+      input[type="submit"] {
+        font-size: 4vw;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      textarea {
+        font-size: 4vw;
+        padding: 3vw 2vw;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Contact Me</h1>
+  <p>Have a question or want to work together? Send me a message below!</p>
+
+  <form action="#" method="POST" onsubmit="alert('Form submitted! (This is a demo, no backend)'); return false;">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Your full name" required />
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+    <div class="submit-div">
+      <input type="submit" value="Send Message" id="submit">
+    </div>
+  </form>
+
+  <script src="portfolio.js"></script>
+</body>
+
+</html>
